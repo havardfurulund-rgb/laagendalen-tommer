@@ -4,9 +4,9 @@ Alle AI-generert interim til ekte gårdsfoto. Krav: kløyvd (ikke stokker).
 
 | id | SKU | fil |
 |----|-----|-----|
-| 1 | Bjørkeved 40 L | 01-bjork-40l.png |
-| 2 | Bjørkeved 60 L | 02-bjork-60l.png |
-| 3 | Blandingsved 40 L | 03-miks-40l.png |
-| 4 | Bjørkeved storsekk 1000 L | 04-bjork-storsekk-1000l.png |
-| 5 | Blandingsved storsekk 1500 L | 05-miks-storsekk-1500l.png |
-| 6 | Furu 60 L | 06-furu-60l.png |
+| 1 | Bjørkeved 40 L | 01-bjork-40l.jpg |
+| 2 | Bjørkeved 60 L | 02-bjork-60l.jpg |
+| 3 | Blandingsved 40 L | 03-miks-40l.jpg |
+| 4 | Bjørkeved storsekk 1000 L | 04-bjork-storsekk-1000l.jpg |
+| 5 | Blandingsved storsekk 1500 L | 05-miks-storsekk-1500l.jpg |
+| 6 | Furu 60 L | 06-furu-60l.jpg |
