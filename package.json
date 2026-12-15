@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check:jsonld": "node scripts/validate-jsonld.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.41.0",
